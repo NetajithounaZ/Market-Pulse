@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Market Pulse">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17233a"/>
+      <stop offset="1" stop-color="#0d1321"/>
+    </linearGradient>
+    <linearGradient id="trend" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#e4b85c"/>
+      <stop offset="1" stop-color="#44d7e8"/>
+    </linearGradient>
+  </defs>
+  <rect x="28" y="28" width="456" height="456" rx="112" fill="url(#bg)" stroke="#344763" stroke-width="16"/>
+  <path d="M116 347h62V257h-62zm109 0h62V191h-62zm109 0h62V125h-62z" fill="#e4b85c" opacity=".88"/>
+  <path d="m120 210 99-57 83 21 99-77" fill="none" stroke="url(#trend)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="401" cy="97" r="20" fill="#44d7e8"/>
+</svg>

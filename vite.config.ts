@@ -163,6 +163,7 @@ function vitePluginPublicPlatformConfig(): Plugin {
       });
     },
     generateBundle() {
+      if (process.env.GITHUB_PAGES === "true") return;
       this.emitFile({ type: "asset", fileName: "api/platform/config.js", source: publicPlatformScript() });
     },
   };
@@ -171,6 +172,7 @@ function vitePluginPublicPlatformConfig(): Plugin {
 const plugins = [vitePluginPublicPlatformConfig(), react(), tailwindcss(), jsxLocPlugin(), vitePluginManusDebugCollector()];
 
 export default defineConfig({
+  base: process.env.GITHUB_PAGES === "true" ? "/Market-Pulse/" : "/",
   plugins,
   resolve: {
     alias: {

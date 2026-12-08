@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "feeds": {
+    "gold": {
+      "source": "GoldSeek",
+      "sourceUrl": "https://goldseek.com/rss.xml",
+      "items": [
+        {
+          "id": "https://goldseek.com/article/gold-and-silver-have-historically-done-quite-well-during-fed-hiking-cycles",
+          "title": "Gold and Silver Have Historically Done Quite Well During Fed Hiking Cycles",
+          "link": "https://goldseek.com/article/gold-and-silver-have-historically-done-quite-well-during-fed-hiking-cycles",
+          "summary": "Gold and Silver Have Historically Done Quite Well During Fed Hiking Cycles For instance, the Fed hiked rates 17 times between 2004 and 2006, lifting the federal funds rate from 1 percent to 5.25 percent. Meanwhile, gold gained 48.9 percent during the same period. Mike Maharrey Mon, 12/07/2026 - 08:30",
+          "publishedAt": "2026-12-07T13:30:24Z",
+          "author": "Mike Maharrey",
+          "source": "GoldSeek",
+          "impact": "High"
+        },
+        {
+          "id": "https://goldseek.com/article/axel-merk-gold-bitcoin-ai-risks-and-physical-resilience",
+          "title": "Axel Merk on Gold, Bitcoin, AI Risks, and Physical Resilience",
+          "link": "https://goldseek.com/article/axel-merk-gold-bitcoin-ai-risks-and-physical-resilience",
+          "summary": "Axel Merk on Gold, Bitcoin, AI Risks, and Physical Resilience Host Maharrey welcomed Axel Merk to discuss the recent split between gold and Bitcoin, cybersecurity concerns, the AI investment boom, and economic uncertainty. MoneyMetals Mon, 12/07/2026 - 08:25",
+          "publishedAt": "2026-12-07T13:25:34Z",
+          "author": "MoneyMetals",
+          "source": "GoldSeek",
+          "impact": "Low"
+        },
+        {
+          "id": "https://goldseek.com/article/technical-scoop-hike-forecast-golden-channel-job-surprises",
+          "title": "Technical Scoop: Hike Forecast, Golden Channel, Job Surprises",
+          "link": "https://goldseek.com/article/technical-scoop-hike-forecast-golden-channel-job-surprises",
+          "summary": "Technical Scoop: Hike Forecast, Golden Channel, Job Surprises Gold has bottomed, as some gold pundits like to declare. Yes, the signs are there...A bullish hammer was left on the charts following the upside reversal on November 25, 2026. David Chapman Mon, 12/07/2026 - 08:00",
+          "publishedAt": "2026-12-07T13:00:31Z",
+          "author": "David Chapman",
+          "source": "GoldSeek",
+          "impact": "Low"
+        },
+        {
+          "id": "https://goldseek.com/article/gold-macro-fomc-2027",
+          "title": "Gold & the Macro Into FOMC, & Into 2027",
+          "link": "https://goldseek.com/article/gold-macro-fomc-2027",
+          "summary": "Gold & the Macro Into FOMC, & Into 2027 Key juncture for gold and its standing within the macro entering 2027 Gary Tanashian Sun, 12/06/2026 - 11:11",
+          "publishedAt": "2026-12-06T16:11:11Z",
+          "author": "Gary Tanashian",
+          "source": "GoldSeek",
+          "impact": "High"
+        },
+        {
+          "id": "https://goldseek.com/article/mr-golds-wild-ride",
+          "title": "Mr. Gold’s Wild Ride",
+          "link": "https://goldseek.com/article/mr-golds-wild-ride",
+          "summary": "Mr. Gold’s Wild Ride Very volatile was our Gold, Squire. After a low-to-high run on Thursday of +141 points, Friday then greeted us with a -125-point El Plungo, only to then later in the session catapult +168 points higher toward settling the week yesterday at 3820. Mark Mead Baillie Sun, 12/06/2026 - 10:55",
+          "publishedAt": "2026-12-06T15:55:00Z",
+          "author": "Mark Mead Baillie",
+          "source": "GoldSeek",
+          "impact": "Low"
+        },
+        {
+          "id": "https://goldseek.com/article/bulls-vs-bears-which-will-control-gold-market",
+          "title": "Bulls vs. Bears: Which Will Control the Gold Market?",
+          "link": "https://goldseek.com/article/bulls-vs-bears-which-will-control-gold-market",
+          "summary": "Bulls vs. Bears: Which Will Control the Gold Market? The Fed may well raise rates in December. It may even go “big” with a 50-basis-point hike. But it’s only a matter of time before the wheels fall off and the Fed starts cutting. I think 0 percent rates in a year are far more likely than 5 percent. Mike Maharrey Sun, 1",
+          "publishedAt": "2026-12-06T15:50:39Z",
+          "author": "Mike Maharrey",
+          "source": "GoldSeek",
+          "impact": "High"
+        },
+        {
+          "id": "https://goldseek.com/article/gold-stocks-dip-it-time-buy",
+          "title": "Gold Stocks Dip: Is It Time To Buy?",
+          "link": "https://goldseek.com/article/gold-stocks-dip-it-time-buy",
+          "summary": "Gold Stocks Dip: Is It Time To Buy? Technical stock chart updates on $GDX, $GDXJ, $WPM, $AGQ, $JNUG, $UUUU and $USAS Morris Hubbartt Sun, 12/06/2026 - 07:53",
+          "publishedAt": "2026-12-06T12:53:20Z",
+          "author": "Morris Hubbartt",
+          "source": "GoldSeek",
+          "impact": "Low"
+        }
+      ],
+      "status": "fresh",
+      "generatedAt": "2026-12-08T08:15:06Z",
+      "lastAttemptAt": "2026-12-08T08:15:06Z",
+      "message": ""
+    },
+    "bitcoin": {
+      "source": "CoinDesk",
+      "sourceUrl": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "items": [
+        {
+          "id": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+          "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+          "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+          "summary": "A bitcoin crash to about $40,800 forced publicly traded companies to sell holdings to repay loans, adding supply pressure to an already weak market.",
+          "publishedAt": "2026-12-08T05:21:11Z",
+          "author": "Shaurya Malwa",
+          "source": "CoinDesk",
+          "impact": "Low"
+        },
+        {
+          "id": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+          "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+          "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+          "summary": "The group took no position on the controversial subject of whether vulnerable coins — such as those thought to belong to Satoshi — should be frozen or burned.",
+          "publishedAt": "2026-12-08T01:27:08Z",
+          "author": "Stephen Alpher",
+          "source": "CoinDesk",
+          "impact": "Low"
+        },
+        {
+          "id": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+          "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+          "link": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+          "summary": "Cryptographers at Espresso Systems spent bitcoin on the live network from locks only a hash-based signature can open, and one version moves like any ordinary payment.",
+          "publishedAt": "2026-12-07T18:23:11Z",
+          "author": "Shaurya Malwa",
+          "source": "CoinDesk",
+          "impact": "Low"
+        },
+        {
+          "id": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+          "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+          "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+          "summary": "Futures liquidations hit $5.6 billion on both Saturday and Sunday as the supply held at a loss climbed to a record 12.5 million BTC.",
+          "publishedAt": "2026-12-07T16:47:27Z",
+          "author": "James Van Straten",
+          "source": "CoinDesk",
+          "impact": "Medium"
+        },
+        {
+          "id": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
+          "title": "Bitcoin’s extreme moves probably aren't going away. Here's why it matters",
+          "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-s-volatility-is-down-but-tail-risk-isn-t-going-away-here-s-why-it-matters",
+          "summary": "Sudden shocks remain as prevalent as in 2016, exposing trading desks that rely on lower overall volatility to size up bets and set risk limits.",
+          "publishedAt": "2026-12-07T16:04:35Z",
+          "author": "Omkar Godbole",
+          "source": "CoinDesk",
+          "impact": "Medium"
+        },
+        {
+          "id": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
+          "title": "Bitcoin’s price crash may be nearing bottom as it drops through key Fibonacci level",
+          "link": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
+          "summary": "Your day-ahead look for Dec. 7, 2026",
+          "publishedAt": "2026-12-07T12:27:04Z",
+          "author": "Omkar Godbole",
+          "source": "CoinDesk",
+          "impact": "Low"
+        },
+        {
+          "id": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+          "title": "Live updates: Bitcoin buoyed by hopes for quantum-resistant plan",
+          "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+          "summary": "Markets are bracing for a Fed rate hike on Wednesday, with the Nasdaq down more than 1%.",
+          "publishedAt": "2026-12-07T11:49:40Z",
+          "author": "James Van Straten",
+          "source": "CoinDesk",
+          "impact": "High"
+        },
+        {
+          "id": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+          "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+          "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+          "summary": "Bitcoin (BTC) has gained 3.2% since midnight UTC, rebounding from a weekend low near $40,800 as concerns over the security of its cryptographic signatures ease.",
+          "publishedAt": "2026-12-07T11:41:50Z",
+          "author": "Oliver Knight",
+          "source": "CoinDesk",
+          "impact": "Low"
+        },
+        {
+          "id": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+          "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+          "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+          "summary": "Bitcoin rebounds after last week’s 22% plunge, as AI companies clarify encryption fears and the market shows signs of being oversold.",
+          "publishedAt": "2026-12-07T05:27:16Z",
+          "author": "Omkar Godbole",
+          "source": "CoinDesk",
+          "impact": "Low"
+        }
+      ],
+      "status": "fresh",
+      "generatedAt": "2026-12-08T08:15:10Z",
+      "lastAttemptAt": "2026-12-08T08:15:10Z",
+      "message": ""
+    }
+  },
+  "generatedAt": "2026-12-08T08:15:13Z"
+}

@@ -1,14 +1,14 @@
 # TODO
 
-- [ ] **Economic calendar:** The dashboard covers US NFP, CPI, PPI, ADP, FOMC, GDP, unemployment and jobless claims with scheduled time, importance and forecast/actual fields; sample entries are labeled and unavailable provider data is not implied to be live.
-- [ ] **Gold and BTC news:** Provide configurable RSS/API source handling for gold (XAU/USD) and Bitcoin, source attribution, refresh state and graceful fallback/error messages.
-- [ ] **AI-style outcome outlook:** Display positive, negative or neutral outcome classifications with transparent heuristic/demo labeling unless a real model is configured.
-- [ ] **Actual vs forecast:** Automatically calculate numeric actual-versus-forecast difference and percentage where valid, with direction and units handled explicitly; explain unavailable/non-numeric values.
-- [ ] **Gold prediction engine:** Show conditional bullish/bearish XAU/USD scenarios with confirmation and invalidation conditions, not unconditional promises.
-- [ ] **DXY analysis:** Show USD strength/weakness context and how direction can affect gold and BTC, labeled as scenario analysis.
-- [ ] **Bitcoin analysis:** Show potential BTC market reaction to the event/news context, with conditional language and risk warning.
-- [ ] **News impact score:** Classify events/news as Low, Medium, High or Extreme and expose the visual distinction.
-- [ ] **Trading signals:** Present conditional BUY/SELL scenarios only with entry confirmation, invalidation and risk warnings; avoid personalized or guaranteed advice.
-- [ ] **Automatic alerts:** Let the user opt in to pre-release browser notifications for important events, configure a lead time, and communicate permission/background limitations.
-- [ ] **Historical accuracy tracker:** Compare saved predictions with actual releases/outcomes, show hit rate and sample count only from available recorded history, and persist local records.
-- [ ] **GitHub-ready deliverable:** Implement and build a responsive website project with source and route manifest; keep data/provider limitations explicit.
+Implementation status: all listed outcomes are implemented in the static project; actual publication to the user's GitHub repository has not been performed.
+
+- [x] **Economic calendar:** Show US NFP, CPI, PPI, ADP, FOMC, GDP, unemployment and jobless claims from the weekly calendar feed; include release times, impact, forecast and actual when supplied. GitHub Actions refreshes the static snapshot on a 15-minute schedule. If the provider is unavailable, show the age/status of the last cached snapshot or an unavailable state; do not fabricate events.
+- [x] **Gold and BTC news:** Show attributed GoldSeek and CoinDesk RSS items in static JSON snapshots refreshed by GitHub Actions; display source and publication/snapshot freshness, preserve the last successful snapshot if a provider fails, and do not invent headlines.
+- [x] **AI prediction limitation:** GitHub Pages cannot securely call a model API without a server. Replace the model call with a clearly labeled local heuristic outlook; do not call it AI or claim validated accuracy.
+- [x] **Actual vs forecast:** Calculate numeric actual-minus-forecast surprise and percentage where valid; explain missing or nonnumeric values and distinguish raw data direction from market reaction.
+- [x] **Gold, DXY and Bitcoin scenarios:** Provide conditional bullish/bearish XAU/USD setups, USD-strength/weakness context, possible BTC reactions, confirmation/invalidation and risk warnings. No guaranteed or personalized trading signals.
+- [x] **Impact scoring:** Distinguish Low, Medium, High and Extreme event/news impact.
+- [x] **Automatic alerts:** Offer pre-release browser notifications for important releases, allow lead-time selection, ask for permission only on opt-in, and state that the page must remain open.
+- [x] **Historical accuracy tracker:** Compare saved local predictions with actual releases when the feed supplies a usable actual; also allow manual outcome logging. Show hit rate only for resolved records and preserve data in browser local storage.
+- [x] **GitHub Pages deployment:** Set the `/Market-Pulse/` asset base, add GitHub Actions Pages deployment and 15-minute static-data refresh workflows, and document setup and provider constraints.
+- [x] **Safe handling:** Treat all third-party feed text/fields as untrusted data; parse as data, render text only, and validate link protocols.
